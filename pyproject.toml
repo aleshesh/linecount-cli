@@ -1,0 +1,6 @@
+[project]
+name = "linecount-cli"
+version = "0.1.0"
+description = "Count code, comment and blank lines for selected file extensions."
+authors = [{ name = "Liam Graham" }]
+requires-python = ">=3.10"
